@@ -7,7 +7,6 @@ public class sum {
         int a=sc.nextInt();
         int b=sc.nextInt();
         int sum=a+b;
-        System.out.println("The sum is:");
-        System.out.println(sum);
+        System.out.println("The sum is:" + sum);
     }
 }
